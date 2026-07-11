@@ -1,0 +1,6 @@
+{
+  "name": "PSIT Companion",
+  "description": "Real-time student companion app for Pranveer Singh Institute of Technology. Features live student ERP portal integration, native academic calendar, and beautiful task boards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
